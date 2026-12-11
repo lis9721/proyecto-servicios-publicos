@@ -27,15 +27,15 @@ Los tres comparten el mismo `JWT_SECRET` y cada uno verifica el token por su cue
 
 ## Ramas, plataformas y URL
 
-Las ramas no se fusionan entre sí. Completar las URL al desplegar.
+Las ramas no se fusionan entre sí. URLs de los despliegues:
 
 | Componente | Rama | Plataforma | URL |
 |---|---|---|---|
-| Documentación y SQL | `main` | GitHub | _pendiente_ |
-| srv-autenticacion | `srv-autenticacion` | Render | _pendiente_ |
-| srv-servicios | `srv-servicios` | Render | _pendiente_ |
-| srv-reportes | `srv-reportes` | Render | _pendiente_ |
-| Frontend | `frontend-react` | Vercel | _pendiente_ |
+| Documentación y SQL | `main` | GitHub | https://github.com/lis9721/proyecto-servicios-publicos |
+| srv-autenticacion | `srv-autenticacion` | Render | https://srv-autenticacion-5hbt.onrender.com |
+| srv-servicios | `srv-servicios` | Render | https://srv-gestion-dhws.onrender.com |
+| srv-reportes | `srv-reportes` | Render | https://srv-reportes-wsfa.onrender.com |
+| Frontend | `frontend-react` | Vercel | https://proyecto-servicios-publicos.vercel.app |
 
 Base de datos: Supabase (PostgreSQL), con los esquemas `authentication` y `servicios_publicos`.
 

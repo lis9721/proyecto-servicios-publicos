@@ -7,15 +7,15 @@
   "variable": [
     {
       "key": "auth_url",
-      "value": "https://REEMPLAZAR-srv-autenticacion.onrender.com"
+      "value": "https://srv-autenticacion-5hbt.onrender.com"
     },
     {
       "key": "servicios_url",
-      "value": "https://REEMPLAZAR-srv-servicios.onrender.com"
+      "value": "https://srv-gestion-dhws.onrender.com"
     },
     {
       "key": "reportes_url",
-      "value": "https://REEMPLAZAR-srv-reportes.onrender.com"
+      "value": "https://srv-reportes-wsfa.onrender.com"
     },
     {
       "key": "codigo",
