@@ -29,18 +29,21 @@ export default function App() {
       <Route
         path="/*"
         element={autenticado ? (
-          <>
-            <header className="barra">
-              <strong>Servicios públicos</strong>
+          <div className="app">
+            <aside className="lateral">
+              <div className="marca">
+                <span className="marca-logo">⚡</span>
+                <strong>Servicios públicos</strong>
+              </div>
               <nav>
-                <NavLink to="/clientes">Clientes</NavLink>
-                <NavLink to="/servicios">Servicios</NavLink>
-                <NavLink to="/consumos">Consumos</NavLink>
-                <NavLink to="/pqrs">PQRS</NavLink>
-                <NavLink to="/reportes">Reportes</NavLink>
+                <NavLink to="/clientes"><span>👥</span> Clientes</NavLink>
+                <NavLink to="/servicios"><span>💧</span> Servicios</NavLink>
+                <NavLink to="/consumos"><span>📊</span> Consumos</NavLink>
+                <NavLink to="/pqrs"><span>💬</span> PQRS</NavLink>
+                <NavLink to="/reportes"><span>📄</span> Reportes</NavLink>
               </nav>
-              <button className="secundario" onClick={salir}>Cerrar sesión</button>
-            </header>
+              <button className="salir" onClick={salir}>Cerrar sesión</button>
+            </aside>
             <main className="contenido">
               <Routes>
                 <Route path="/clientes" element={<Clientes />} />
@@ -51,7 +54,7 @@ export default function App() {
                 <Route path="*" element={<Navigate to="/clientes" replace />} />
               </Routes>
             </main>
-          </>
+          </div>
         ) : <Navigate to="/login" replace />}
       />
     </Routes>

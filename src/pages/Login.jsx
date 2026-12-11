@@ -8,11 +8,14 @@ export default function Login() {
   let errorConfig = '';
   try { destino = urlLoginGoogle(); } catch (e) { errorConfig = e.message; }
   return (
-    <main className="login">
-      <h1>Servicios públicos</h1>
-      <p>Gestiona clientes, consumos, facturas y PQRS.</p>
-      <MensajeError mensaje={params.get('error') || errorConfig} />
-      <a className="boton" href={destino}>Iniciar sesión con Google</a>
-    </main>
+    <div className="login-fondo">
+      <main className="login">
+        <div className="login-logo">⚡</div>
+        <h1>Servicios públicos</h1>
+        <p>Gestiona clientes, consumos, facturas y PQRS.</p>
+        <MensajeError mensaje={params.get('error') || errorConfig} />
+        <a className="boton" href={destino}>Iniciar sesión con Google</a>
+      </main>
+    </div>
   );
 }
