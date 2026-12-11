@@ -41,7 +41,7 @@ Base de datos: Supabase (PostgreSQL), con los esquemas `authentication` y `servi
 
 ## Instalación local
 
-1. Crear el proyecto en Supabase y ejecutar en el SQL Editor `parametrization/01_authentication.sql` y `parametrization/02_servicios_publicos.sql`. El primer script también migra instalaciones antiguas de `oauth_state` que usan la columna `expira`.
+1. Crear el proyecto en Supabase y ejecutar en el SQL Editor `parametrization/01_authentication.sql` y `parametrization/02_servicios_publicos.sql`.
 2. En cada servicio: copiar `.env.example` a `.env`, completar las variables, y ejecutar `npm install` y `npm start`.
 3. Frontend: copiar `.env.example` a `.env`, ejecutar `npm install` y `npm run dev` (puerto 5173).
 
